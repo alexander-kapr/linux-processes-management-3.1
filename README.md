@@ -1,2 +1,3 @@
-# linux-processes-management-3.1
-practical-devops-processes-management
+# Task on Linux Processes
+
+Using known Linux commands increase the value of CPU Load Average above 80%. Solution in the `processes.sh` file.
